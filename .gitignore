@@ -1,0 +1,12 @@
+# Ansible
+*.retry
+__pycache__/
+*.pyc
+
+# Local Ansible inventory with private settings
+inventory.local.ini
+
+# SSH private keys
+*.pem
+id_rsa
+id_ed25519
